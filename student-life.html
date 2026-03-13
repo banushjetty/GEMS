@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Life - Excellence Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(30, 60, 114, 0.85), rgba(42, 82, 152, 0.85)),
+                        url('https://via.placeholder.com/1200x300') center/cover;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        .page-content {
+            padding: 60px 20px;
+        }
+
+        .content-section {
+            margin-bottom: 4rem;
+        }
+
+        .content-section h2 {
+            color: #1e3c72;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid #ffc107;
+            padding-bottom: 1rem;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-item {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            height: 250px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .activity-card {
+            background: white;
+            border-left: 4px solid #ffc107;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .activity-card h3 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+        }
+
+        .activity-card p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .clubs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .club-badge {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .club-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .club-badge h3 {
+            color: #1e3c72;
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .club-badge p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Excellence Academy</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="student-life.html" class="active">Student Life</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Student Life at Excellence Academy</h1>
+    </section>
+
+    <!-- Page Content -->
+    <section class="page-content">
+        <div class="container">
+            <!-- Introduction -->
+            <div class="content-section">
+                <h2>Beyond Academics</h2>
+                <p>At Excellence Academy, we believe that education extends beyond the classroom. Our comprehensive
+                approach to student development includes a wide range of co-curricular and extracurricular activities
+                designed to nurture creativity, leadership, physical fitness, and social responsibility.</p>
+            </div>
+
+            <!-- Sports Programs -->
+            <div class="content-section">
+                <h2>Sports Programs</h2>
+                <p>We encourage students to participate in sports and physical activities for overall development
+                and health. Our sports facilities are state-of-the-art and staffed by experienced coaches.</p>
+
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <h3>⚽ Football</h3>
+                        <p>Professional coaching and regular practice sessions. Students compete in inter-school
+                        tournaments and develop team spirit.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>🏀 Basketball</h3>
+                        <p>State-of-the-art court facilities with experienced coaches. Boys and girls teams compete
+                        in league matches throughout the year.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>🎾 Tennis</h3>
+                        <p>Professional tennis courts and certified trainers. Students of all levels can participate
+                        and improve their skills.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>🏊 Swimming</h3>
+                        <p>Olympic-size swimming pool with trained lifeguards. Swimming classes available for
+                        beginners through advanced learners.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>🏐 Volleyball</h3>
+                        <p>Regular tournament participation. Boys and girls teams receive professional coaching and
+                        compete at district and state levels.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>🏃 Track & Field</h3>
+                        <p>Modern athletic track and field facilities. Annual sports day with events for all grades
+                        and skill levels.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Clubs & Activities -->
+            <div class="content-section">
+                <h2>Student Clubs & Organizations</h2>
+                <p>Students can join various clubs based on their interests. These clubs provide platforms for
+                creative expression, skill development, and social engagement.</p>
+
+                <div class="clubs-grid">
+                    <div class="club-badge">
+                        <div class="club-icon">📚</div>
+                        <h3>Debate Club</h3>
+                        <p>Develop public speaking and critical thinking skills through debates and discussions.</p>
+                    </div>
+                    <div class="club-badge">
+                        <div class="club-icon">🎭</div>
+                        <h3>Drama Club</h3>
+                        <p>Participate in plays, musicals, and theatrical productions throughout the year.</p>
+                    </div>
+                    <div class="club-badge">
+                        <div class="club-icon">🎨</div>
+                        <h3>Art Club</h3>
+                        <p>Explore various art forms and techniques with exhibitions and competitions.</p>
+                    </div>
+                    <div class="club-badge">
+                        <div class="club-icon">🎵</div>
+                        <h3>Music Club</h3>
+                        <p>Learn various instruments and participate in concerts and cultural programs.</p>
+                    </div>
+                    <div class="club-badge">
+                        <div class="club-icon">💻</div>
+                        <h3>Tech Club</h3>
+                        <p>Coding, robotics, and technology projects for tech-enthusiast students.</p>
+                    </div>
+                    <div class="club-badge">
+                        <div class="club-icon">📰</div>
+                        <h3>School Magazine</h3>
+                        <p>Creative writing, photography, and design for the school's official magazine.</p>
+                    </div>
+                    <div class="club-badge">
+                        <div class="club-icon">🌍</div>
+                        <h3>Environment Club</h3>
+                        <p>Environmental awareness and sustainability initiatives on and off campus.</p>
+                    </div>
+                    <div class="club-badge">
+                        <div class="club-icon">❤️</div>
+                        <h3>Community Service</h3>
+                        <p>Volunteer opportunities and community outreach programs throughout the year.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cultural Programs -->
+            <div class="content-section">
+                <h2>Cultural & Annual Events</h2>
+                <p>We celebrate cultural diversity and organize major events throughout the academic year:</p>
+
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <h3>Annual Sports Day</h3>
+                        <p>A grand celebration of athletics featuring competitive and fun events for all students.
+                        Includes track and field, team sports, and cultural performances.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>Founders Day Celebration</h3>
+                        <p>Special assembly to celebrate the school's founding. Includes awards, performances,
+                        and recognition of outstanding achievements.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>Annual Arts Festival</h3>
+                        <p>Showcase of student talents in music, dance, drama, and visual arts. Exhibition of
+                        student artwork throughout the campus.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>Cultural Day</h3>
+                        <p>Celebration of diverse cultures with traditional dress, food, music, and dance from
+                        different communities.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>Science Fair & Innovation Expo</h3>
+                        <p>Students showcase their research projects, scientific experiments, and innovative ideas
+                        in a competitive platform.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>Graduation Ceremony</h3>
+                        <p>A formal celebration for graduating students with speeches, performances, and awards
+                        recognizing academic and co-curricular achievements.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Student Gallery -->
+            <div class="content-section">
+                <h2>Photo Gallery</h2>
+                <p>Moments from our school life and activities:</p>
+                <div class="gallery-grid">
+                    <div class="gallery-item"></div>
+                    <div class="gallery-item"></div>
+                    <div class="gallery-item"></div>
+                    <div class="gallery-item"></div>
+                    <div class="gallery-item"></div>
+                    <div class="gallery-item"></div>
+                </div>
+            </div>
+
+            <!-- Student Support -->
+            <div class="content-section">
+                <h2>Student Support & Counseling</h2>
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <h3>Academic Counseling</h3>
+                        <p>Expert guidance on subject selection, study techniques, and academic planning for
+                        future educational opportunities.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>Career Guidance</h3>
+                        <p>Comprehensive career counseling and placement assistance for career planning and
+                        skill development.</p>
+                    </div>
+                    <div class="activity-card">
+                        <h3>Personal Counseling</h3>
+                        <p>Trained counselors available for personal development, stress management, and mental
+                        health support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Excellence Academy</h3>
+                    <p>Quality education for a brighter future.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: info@excellenceacademy.edu</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Education Lane, City, State 12345</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Excellence Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Modern Academy</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🎓</span>
+                    <span>Modern Academy</span>
+                </a>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="admissions.html">Admissions</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html" class="active">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1>Get in Touch</h1>
+    </div>
+
+    <!-- PAGE CONTENT -->
+    <section class="page-content">
+        <div class="container">
+            <h2>Contact Information</h2>
+
+            <div class="two-column">
+                <div>
+                    <div class="card">
+                        <h3>📍 School Address</h3>
+                        <p>123 Education Street<br>
+                        Academic City<br>
+                        State 456789<br>
+                        Country</p>
+                    </div>
+
+                    <div class="card" style="margin-top: 2rem;">
+                        <h3>📞 Phone Numbers</h3>
+                        <p><strong>Main Office:</strong> +1 (555) 123-4567<br>
+                        <strong>Principal's Office:</strong> +1 (555) 123-4568<br>
+                        <strong>Admissions:</strong> +1 (555) 123-4569<br>
+                        <strong>Office Hours:</strong> 8:00 AM - 4:00 PM</p>
+                    </div>
+
+                    <div class="card" style="margin-top: 2rem;">
+                        <h3>✉️ Email</h3>
+                        <p><strong>General:</strong> info@modernacademy.edu<br>
+                        <strong>Admissions:</strong> admissions@modernacademy.edu<br>
+                        <strong>Support:</strong> support@modernacademy.edu</p>
+                    </div>
+
+                    <div class="card" style="margin-top: 2rem;">
+                        <h3>🕐 Office Hours</h3>
+                        <p><strong>Monday - Friday:</strong> 8:00 AM - 4:00 PM<br>
+                        <strong>Saturday:</strong> 9:00 AM - 1:00 PM<br>
+                        <strong>Sunday & Holidays:</strong> Closed</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 1.5rem;">📧 Send us a Message</h3>
+                    <form class="form-container" style="max-width: 100%; margin: 0; box-shadow: none; border: 1px solid #ddd; padding: 2rem;" onsubmit="handleContactForm(event)">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="admission">Admission Inquiry</option>
+                                <option value="academics">Academic Information</option>
+                                <option value="fees">Fees & Payment</option>
+                                <option value="events">Events & Activities</option>
+                                <option value="complaint">Complaint/Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Write your message here..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <h2 style="margin-top: 3rem;">Frequently Asked Questions</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>What are the admission requirements?</h3>
+                    <p>Admissions are based on entrance test, interview, and previous academic performance. Please visit the Admissions page for detailed requirements and application process.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Do you offer scholarships?</h3>
+                    <p>Yes, we offer merit-based scholarships, sports scholarships, and need-based scholarships for eligible students. Contact our admissions office for details.</p>
+                </div>
+
+                <div class="card">
+                    <h3>What is the fee structure?</h3>
+                    <p>Fees vary for different class levels. We offer installment options and special rates for siblings. Contact office for current fee structure.</p>
+                </div>
+
+                <div class="card">
+                    <h3>What are school timings?</h3>
+                    <p>Primary classes: 8:30 AM - 1:00 PM. Secondary classes: 8:30 AM - 3:30 PM. Office hours: 8:00 AM - 4:00 PM (Mon-Fri).</p>
+                </div>
+
+                <div class="card">
+                    <h3>Do you provide transportation?</h3>
+                    <p>Yes, we have a fleet of buses covering various routes. Transportation is optional and charges are separate from tuition fees.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Can I meet the Principal?</h3>
+                    <p>Yes, appointments can be scheduled with the Principal's office. Please call ahead or send an email to fix an appointment.</p>
+                </div>
+
+                <div class="card">
+                    <h3>What co-curricular activities are available?</h3>
+                    <p>We offer sports, music, art, drama, debate, science clubs, and many more activities. All students are encouraged to participate in at least one activity.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Is there a medical facility?</h3>
+                    <p>Yes, we have a well-equipped school clinic with a qualified nurse and first-aid facility. Serious cases are referred to nearby hospitals.</p>
+                </div>
+            </div>
+
+            <h2>Map Location</h2>
+            <div style="background: #f0f0f0; padding: 2rem; border-radius: 10px; margin-top: 2rem; text-align: center;">
+                <p style="color: #666; font-size: 1.1rem;">📍 Modern Academy Location on Map</p>
+                <p style="color: #999; margin-top: 1rem;">Embed your Google Map here by adding an iframe with maps API</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>Modern Academy is committed to providing quality education and developing well-rounded individuals who contribute positively to society.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="about.html">About</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="admissions.html">Admissions</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Education Street, City, Country</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>✉️ info@modernacademy.edu</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Modern Academy. All rights reserved. | Designed with ❤️ for Education</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

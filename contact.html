@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Gayatri EM HS</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/school-logo.jpg" alt="Gayatri English Medium High School Logo" class="logo-img">
+                    <span>Gayatri EM HS</span>
+                </a>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="academic-calendar.html">Calendar</a>
+                    <a href="admissions.html">Admissions</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html" class="active">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <h1>Get in Touch</h1>
+    </div>
+
+    <!-- PAGE CONTENT -->
+    <section class="page-content">
+        <div class="container">
+            <h2>Contact Information</h2>
+
+            <div class="two-column">
+                <div>
+                    <div class="card">
+                        <h3>📍 School Address</h3>
+                        <p>Vidya College Road<br>
+                        Paparajuthota<br>
+                        Chirala, Andhra Pradesh 523155<br>
+                        India</p>
+                    </div>
+
+                    <div class="card" style="margin-top: 2rem;">
+                        <h3>📞 Phone Numbers</h3>
+                        <p><strong>Main Office:</strong> 9248099366<br>
+                        <strong>Admissions:</strong> 9248199366<br>
+                        <strong>Office Hours:</strong> 09:30 AM - 06:30 PM</p>
+                    </div>
+
+                    <div class="card" style="margin-top: 2rem;">
+                        <h3>✉️ Email</h3>
+                        <p><strong>General:</strong> info@gayatriemhs.edu<br>
+                        <strong>Admissions:</strong> admissions@gayatriemhs.edu</p>
+                    </div>
+
+                    <div class="card" style="margin-top: 2rem;">
+                        <h3>🕐 Office Hours</h3>
+                        <p><strong>Monday - Saturday:</strong> 09:30 AM - 06:30 PM<br>
+                        <strong>Classes:</strong> 09:30 AM - 04:00 PM<br>
+                        <strong>Sunday & Holidays:</strong> Closed</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 1.5rem;">📧 Send us a Message</h3>
+                    <form class="form-container" style="max-width: 100%; margin: 0; box-shadow: none; border: 1px solid #ddd; padding: 2rem;" onsubmit="handleContactForm(event)">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="admission">Admission Inquiry</option>
+                                <option value="academics">Academic Information</option>
+                                <option value="fees">Fees & Payment</option>
+                                <option value="events">Events & Activities</option>
+                                <option value="complaint">Complaint/Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Write your message here..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1rem;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <h2 style="margin-top: 3rem;">Frequently Asked Questions</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>What are the admission requirements?</h3>
+                    <p>Admissions are based on entrance test, interview, and previous academic performance. We accept students for Classes 6-10. Visit the Admissions page for detailed requirements.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Do you offer scholarships?</h3>
+                    <p>Yes, we offer merit-based scholarships, sports scholarships, arts & cultural scholarships, and need-based support for eligible students. Contact admissions office for details.</p>
+                </div>
+
+                <div class="card">
+                    <h3>What is the fee structure?</h3>
+                    <p>Fees vary for Classes 6-8 (₹26,500 annually) and Classes 9-10 (₹32,000 annually). We offer installment options. Visit admissions page for complete details.</p>
+                </div>
+
+                <div class="card">
+                    <h3>What are school timings?</h3>
+                    <p>Classes run from 09:30 AM to 04:00 PM. Office hours are 09:30 AM to 06:30 PM, Monday to Saturday. We are closed on Sundays and public holidays.</p>
+                </div>
+
+                <div class="card">
+                    <h3>What is NacFun?</h3>
+                    <p>National Active Championship (NacFun) is a co-curricular program where students participate in music, dance, art, comedy, poetry, and various talent competitions. It's integral to our holistic development approach.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Can I meet the Principal?</h3>
+                    <p>Yes, appointments can be scheduled with the Principal's office. Please call 9248099366 or send an email in advance to fix an appointment within office hours.</p>
+                </div>
+
+                <div class="card">
+                    <h3>What co-curricular activities are available?</h3>
+                    <p>We offer NacFun activities (music, dance, art, poetry, comedy), sports programs, and various clubs. All students are encouraged to participate in at least one activity for overall development.</p>
+                </div>
+
+                <div class="card">
+                    <h3>How can parents stay updated?</h3>
+                    <p>We maintain regular communication through parent-teacher meetings, progress reports, and notifications. Parents can contact teachers or office for updates on academic and co-curricular activities.</p>
+                </div>
+            </div>
+
+            <h2>Map Location</h2>
+            <div style="background: #f0f0f0; padding: 2rem; border-radius: 10px; margin-top: 2rem; text-align: center;">
+                <p style="color: #666; font-size: 1.1rem;">📍 Gayatri EM HS Location on Map</p>
+                <p style="color: #999; margin-top: 1rem;">Vidya College Road, Paparajuthota, Chirala, AP 523155</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>Gayatri English Medium High School is committed to providing quality education from Nursery to Class 10, with emphasis on English medium instruction, critical thinking, and holistic development in Chirala.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="about.html">About</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="academic-calendar.html">Academic Calendar</a>
+                    <a href="admissions.html">Admissions</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 Vidya College Road, Paparajuthota, Chirala, AP 523155</p>
+                    <p>📞 9248199366</p>
+                    <p>✉️ info@gayatriemhs.edu</p>
+                </div>
+                
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gayatri English Medium High School. All rights reserved. | Shaping Futures with Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+

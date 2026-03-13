@@ -1,0 +1,433 @@
+================================================================================
+                    NODEJS SERVER - MODERN ACADEMY WEBSITE
+                            COMPLETE SETUP GUIDE
+================================================================================
+
+Great choice! Node.js is MUCH easier than Java and simpler than Python!
+
+This guide will get your website running in 5 minutes!
+
+================================================================================
+                        WHAT IS NODE.JS?
+================================================================================
+
+Node.js is:
+✅ JavaScript running on a server
+✅ Super easy to install
+✅ Perfect for websites
+✅ Fast and lightweight
+✅ Industry standard
+
+You already have the website (HTML/CSS/JS) - Node.js just serves it!
+
+================================================================================
+                    ⚡ QUICK START (5 MINUTES)
+================================================================================
+
+STEP 1: DOWNLOAD NODE.JS (2 minutes)
+─────────────────────────────────────
+
+1. Go to: https://nodejs.org
+2. Click "LTS" (Long Term Support) - the green button
+3. Download the Windows installer
+4. Run the installer
+5. Click "Next" → "Next" → "Next" → "Install"
+6. Wait for installation to finish
+7. Click "Finish"
+8. Restart your computer (important!)
+
+STEP 2: VERIFY NODE.JS INSTALLED (30 seconds)
+──────────────────────────────────────────────
+
+1. Open PowerShell (Windows Key + R → type: powershell → Enter)
+2. Type this command:
+   node --version
+3. Press Enter
+4. You should see: v18.x.x or higher ✓
+
+If nothing appears: Restart computer and try again
+
+STEP 3: INSTALL DEPENDENCIES (1 minute)
+─────────────────────────────────────────
+
+In PowerShell, navigate to your folder and install dependencies:
+
+Copy and paste this command:
+cd "C:\Users\banus\OneDrive\Desktop\a"
+
+Then copy and paste this:
+npm install
+
+Wait for it to finish...
+It will create a "node_modules" folder with everything needed!
+
+STEP 4: START THE SERVER (30 seconds)
+───────────────────────────────────────
+
+In PowerShell (same folder), type:
+npm start
+
+You should see:
+════════════════════════════════════════════════════════
+✅ Modern Academy Server is Running!
+════════════════════════════════════════════════════════
+📍 Open your browser and go to:
+   http://localhost:3000
+════════════════════════════════════════════════════════
+
+STEP 5: OPEN WEBSITE (10 seconds)
+──────────────────────────────────
+
+1. Open your browser (Chrome, Firefox, Edge)
+2. Go to: http://localhost:3000
+3. Your website loads! ✓
+
+✅ DONE! Your website is running with Node.js!
+
+================================================================================
+                        FILES YOU NEED
+================================================================================
+
+All these files should be in: C:\Users\banus\OneDrive\Desktop\a\
+
+✓ server.js                    (Node.js server file - NEW)
+✓ package.json                 (Dependencies file - NEW)
+✓ index.html
+✓ about.html
+✓ academics.html
+✓ admissions.html
+✓ gallery.html
+✓ contact.html
+✓ css/
+│   └── main.css
+✓ js/
+    └── main.js
+
+================================================================================
+                    STEP-BY-STEP WITH SCREENSHOTS
+================================================================================
+
+STEP 1: INSTALL NODE.JS
+───────────────────────
+
+1. Go to https://nodejs.org in your browser
+
+   You'll see two big buttons:
+   - "Download LTS" (left - green) ← CLICK THIS ONE
+   - "Download Current" (right - gray)
+
+2. Click the LTS button
+3. It downloads a .msi file
+4. Double-click the downloaded file
+5. Click "I agree" to license
+6. Click "Next" for each screen
+7. Click "Install"
+8. Wait for installation...
+9. Click "Finish"
+10. RESTART YOUR COMPUTER
+
+STEP 2: VERIFY INSTALLATION
+────────────────────────────
+
+After restart:
+1. Press Windows Key + R
+2. Type: powershell
+3. Press Enter
+4. Type: node --version
+5. Press Enter
+6. See v18.x.x or higher?
+   YES ✓ → Go to STEP 3
+   NO ✗ → Restart computer again
+
+STEP 3: INSTALL DEPENDENCIES
+─────────────────────────────
+
+1. PowerShell is still open
+2. Copy this command: cd "C:\Users\banus\OneDrive\Desktop\a"
+3. Right-click in PowerShell → Paste
+4. Press Enter
+5. You should see:
+   C:\Users\banus\OneDrive\Desktop\a>
+6. Copy this: npm install
+7. Right-click → Paste
+8. Press Enter
+9. Wait... it installs packages...
+10. When done, you see:
+    added X packages in Y seconds
+
+STEP 4: START SERVER
+────────────────────
+
+1. Still in PowerShell (same location)
+2. Copy: npm start
+3. Right-click → Paste
+4. Press Enter
+5. See the success message:
+   ✅ Modern Academy Server is Running!
+   📍 Open your browser and go to: http://localhost:3000
+6. DO NOT CLOSE THIS POWERSHELL WINDOW!
+
+STEP 5: OPEN WEBSITE
+────────────────────
+
+1. Open Chrome, Firefox, or Edge
+2. In address bar, type: localhost:3000
+3. Press Enter
+4. Website loads! ✓
+
+DONE! ✓
+
+================================================================================
+                        TESTING YOUR WEBSITE
+================================================================================
+
+Now test all features:
+
+Navigation:
+☐ Click "Home" → Works?
+☐ Click "About" → Works?
+☐ Click "Academics" → Works?
+☐ Click "Admissions" → Works?
+☐ Click "Gallery" → Works?
+☐ Click "Contact" → Works?
+
+Forms:
+☐ Fill admission form → Submit → See success message?
+☐ Fill contact form → Submit → See success message?
+
+Mobile View:
+☐ Press F12 (Developer Tools)
+☐ Press Ctrl+Shift+M (Toggle Mobile View)
+☐ Check if responsive layout works
+☐ Try different device sizes
+
+✓ All working? Great! Your website is perfect!
+
+================================================================================
+                        EDITING & CUSTOMIZING
+================================================================================
+
+Your website is live! Now you can:
+
+1. EDIT CONTENT
+   Open any HTML file in text editor
+   Edit content (school name, contact info, etc.)
+   Save file (Ctrl+S)
+   Refresh browser (F5)
+   Changes appear immediately!
+
+2. EDIT STYLES
+   Open css/main.css in text editor
+   Change colors, fonts, sizes
+   Save file
+   Refresh browser
+   See changes!
+
+3. EDIT JAVASCRIPT
+   Open js/main.js in text editor
+   Modify form handling, animations
+   Save file
+   Refresh browser
+   See changes!
+
+All changes are instant - just save and refresh!
+
+================================================================================
+                        STOP & START SERVER
+================================================================================
+
+TO STOP THE SERVER:
+1. Go to PowerShell window
+2. Press Ctrl+C
+3. It asks "Terminate batch job (Y/N)?"
+4. Type: Y
+5. Press Enter
+6. Server stops
+
+TO START AGAIN:
+1. In same PowerShell (in the a folder)
+2. Type: npm start
+3. Press Enter
+4. Server runs again!
+
+================================================================================
+                        TROUBLESHOOTING
+================================================================================
+
+PROBLEM: "Node is not recognized"
+──────────────────────────────────
+SOLUTION:
+1. You didn't restart computer after installing Node.js
+2. Restart computer
+3. Try again
+
+PROBLEM: "npm is not recognized"
+─────────────────────────────────
+SOLUTION:
+1. Restart computer (Node.js installation not fully loaded)
+2. Try again
+
+PROBLEM: "Cannot find module 'express'"
+────────────────────────────────────────
+SOLUTION:
+1. You skipped Step 3 (npm install)
+2. Make sure you're in: C:\Users\banus\OneDrive\Desktop\a
+3. Run: npm install
+4. Wait for completion
+5. Then run: npm start
+
+PROBLEM: "Port 3000 already in use"
+───────────────────────────────────
+SOLUTION:
+1. Another program is using port 3000
+2. Either close that program, or
+3. Change port in server.js:
+   Find: const PORT = 3000;
+   Change to: const PORT = 3001;
+   (or 3002, 3003, etc.)
+4. Save server.js
+5. Restart server (Ctrl+C then npm start)
+6. Go to: http://localhost:3001
+
+PROBLEM: "Website not loading"
+──────────────────────────────
+SOLUTION:
+1. Check PowerShell shows success message
+2. Check address bar: http://localhost:3000 (not localhost:8000)
+3. Check PowerShell window is still running
+4. Try refreshing (F5)
+5. Try clearing cache (Ctrl+Shift+Delete)
+
+PROBLEM: "Website blank or broken"
+──────────────────────────────────
+SOLUTION:
+1. Check all HTML files are in a folder
+2. Check css/ and js/ folders exist
+3. Check main.css is in css/ folder
+4. Check main.js is in js/ folder
+5. Restart server: Ctrl+C then npm start
+
+================================================================================
+                        NEXT STEPS
+================================================================================
+
+1. ✓ Install Node.js
+2. ✓ Verify installation
+3. ✓ Run npm install
+4. ✓ Start server with npm start
+5. ✓ Open http://localhost:3000
+6. ✓ Test all pages
+7. ✓ Customize content
+8. DEPLOY TO INTERNET (when ready)
+
+================================================================================
+                        DEPLOY TO INTERNET (OPTIONAL)
+================================================================================
+
+When you're happy with your website, deploy it FREE:
+
+OPTION 1: HEROKU (Free)
+───────────────────────
+1. Create account: https://www.heroku.com
+2. Download Heroku CLI
+3. Run: heroku login
+4. Run: heroku create
+5. Run: git push heroku main
+6. Website goes live!
+7. Get URL: https://your-app-name.herokuapp.com
+
+OPTION 2: NETLIFY (Free)
+─────────────────────────
+1. Go to: https://www.netlify.com
+2. Drag and drop your folder
+3. Website is live in seconds!
+
+OPTION 3: GITHUB PAGES (Free)
+──────────────────────────────
+1. Create GitHub account
+2. Upload your files
+3. Enable GitHub Pages
+4. Website is live!
+
+================================================================================
+                        USEFUL COMMANDS
+================================================================================
+
+Start server:
+npm start
+
+Stop server:
+Ctrl+C then press Y
+
+Install dependencies:
+npm install
+
+Check Node version:
+node --version
+
+Check npm version:
+npm --version
+
+List installed packages:
+npm list
+
+================================================================================
+                        FILE LOCATIONS
+================================================================================
+
+All files should be in:
+C:\Users\banus\OneDrive\Desktop\a\
+
+Structure:
+├── server.js                (NEW - Node.js server)
+├── package.json             (NEW - Dependencies)
+├── index.html
+├── about.html
+├── academics.html
+├── admissions.html
+├── gallery.html
+├── contact.html
+├── css/
+│   └── main.css
+├── js/
+│   └── main.js
+└── node_modules/            (Created by npm install)
+
+================================================================================
+                        SUCCESS CHECKLIST
+================================================================================
+
+After following all steps, you should have:
+
+☐ Node.js installed
+☐ PowerShell shows version when you run: node --version
+☐ All files copied to C:\Users\banus\OneDrive\Desktop\a\
+☐ npm install completed successfully
+☐ Server runs with: npm start
+☐ PowerShell shows success message
+☐ Browser loads: http://localhost:3000
+☐ Website displays correctly
+☐ All pages work
+☐ Forms work
+☐ Mobile view works
+
+If all checked ✓ → YOUR WEBSITE IS PERFECT!
+
+================================================================================
+                        YOU DID IT! 🎉
+================================================================================
+
+Your Modern Academy website is now running with Node.js!
+
+No more localhost refused errors!
+No Python complications!
+Just simple Node.js running your website!
+
+Next: Customize it with your school information!
+Then: Deploy it to the internet when ready!
+
+Questions? Refer back to the TROUBLESHOOTING section above!
+
+Happy coding! 🚀
+
+================================================================================

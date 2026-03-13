@@ -1,0 +1,21 @@
+{
+  "name": "modern-academy",
+  "version": "1.0.0",
+  "description": "Modern Academy School Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "school",
+    "website",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^4.18.2",
+    "nodemailer": "^8.0.2"
+  }
+}
