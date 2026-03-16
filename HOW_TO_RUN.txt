@@ -1,0 +1,15 @@
+# HOW TO RUN GEMS School Website
+
+## Prerequisites
+- Node.js (v18+)
+- PostgreSQL database
+
+## Quick Start
+1. `npm install`
+2. Setup DB (.env with DB_URL), run `psql < db/school-schema.sql`
+3. Frontend: `npm start` → http://localhost:3000
+4. API: `npm run start:api` → http://localhost:4000/v1/health
+5. Demo data: `npm run seed:api`
+6. Dashboard: http://localhost:3000/dashboard.html
+
+See README.md for details.

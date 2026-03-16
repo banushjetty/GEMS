@@ -1,2 +1,5 @@
-Place your logo image here as: c:\Users\banus\Downloads\gayatri school logo.jpg
+✅ Images copied to assets/images/
+- school-logo.jpg
+- last-year-results.jpg
 
+Delete this file if no more needed.
